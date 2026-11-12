@@ -19,7 +19,7 @@ Assumimos cada detalhe do desenvolvimento para que você não precise se preocup
 
 Desenvolvemos com o ecossistema moderno que mais confiamos e dominamos:
 
-`Vue.js` `Nuxt 4` `Tailwind CSS v4` `Vite` `TypeScript`
+`Vue.js` `Nuxt 4` `TypeScript` `Vite` `Tailwind CSS`
 
 ---
 
